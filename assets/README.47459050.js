@@ -1,0 +1,1 @@
+import{j as e,o as a,c as o}from"./app.48dec538.js";const s={class:"prose prose-sm m-auto text-left"},_={meta:[]},d={name:"README",setup(r,{expose:t}){return e({meta:[]}),t({frontmatter:{meta:[]}}),(m,n)=>(a(),o("div",s))}};export{d as default,_ as frontmatter};
